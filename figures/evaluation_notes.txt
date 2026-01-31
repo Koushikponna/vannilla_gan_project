@@ -1,0 +1,4 @@
+Evaluation Summary:
+- Vanilla GAN trained on 100 images
+- Generated images show basic texture patterns
+- Blurriness due to limited data and simple architecture
